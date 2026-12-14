@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.fallends2024.indiopicaro",
+        "sha256_cert_fingerprints": ["0C:E2:DE:C7:E4:72:04:1A:09:7A:45:DE:8C:B6:EA:B1:E9:A9:F6:CE:14:C1:45:AB:3D:81:2D:E3:07:5A:E1:BD"]
+      }
+    }]
